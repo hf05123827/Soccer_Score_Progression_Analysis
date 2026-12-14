@@ -52,7 +52,7 @@ Dixon, M. J. and Robinson, M. E. (1998). *A birth process model for association 
 | アウェイのその他のリード | 0-2, 1-2, 1-3, … |
 
 ### 尤度
-　試合中の得点時刻を $t_1, \dots, t_m$ とし、$l$ 番目の得点がアウェイなら $J_l = 1$、ホームなら $J_l = 0$ とすると、1試合の尤度は
+　試合中の得点時刻を $t_1, \dots, t_m$ とし、 $l$ 番目の得点がアウェイなら $J_l = 1$、ホームなら $J_l = 0$ とすると、1試合の尤度は
 
 ```math
 L = \exp\left(-\int_0^1 \lambda(t)\,dt\right)\exp\left(-\int_0^1 \mu(t)\,dt\right)\prod_{l=1}^{m} \lambda(t_l)^{1-J_l}\,\mu(t_l)^{J_l}
