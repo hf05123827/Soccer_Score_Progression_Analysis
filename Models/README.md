@@ -123,7 +123,7 @@ Pollock, J. (2015). *Statistical modelling and Bayesian inference for match outc
 \alpha_k(t, w) = \beta(w)\,\alpha_{l,k}(t) + \bigl(1 - \beta(w)\bigr)\,\alpha_{m,k}(t)
 ```
 
-**(1) 試合の状況**：負けている（$s=-1$）、同点（$s=0$）、勝っている（$s=1$）の3状態ごとに、時間とともに直線的に変化させる。
+**(1) 試合の状況**：負けている（ $s=-1$ ）、同点（ $s=0$ ）、勝っている（ $s=1$ ）の3状態ごとに、時間とともに直線的に変化させる。
 
 ```math
 \alpha_{m,k}(t) = c_s + (d_s - c_s)\,t, \qquad c_s, d_s \in [0, 1]
@@ -150,6 +150,4 @@ Pollock, J. (2015). *Statistical modelling and Bayesian inference for match outc
 
 $A$ が大きな負の値で $B$ が0に近ければ、$\beta(w)$ はほぼ0になり、試合の状況だけを使うモデルになる。
 
-### このモデルが意味すること
-　チームは順位の変化をすぐに知ることができる、と仮定している。
-そのため、同じ時間に行われている別の試合の得点が順位を動かし、この試合の得点強度も変える。つまり、同時に行われる試合どうしは独立ではなくなる。
+
