@@ -151,7 +151,7 @@ Pollock, J. (2015). *Statistical modelling and Bayesian inference for match outc
 \beta(w) = g(A + Bw), \qquad B > 0
 ```
 
-$A$ が大きな負の値で $B$ が0に近ければ、$\beta(w)$ はほぼ0になり、試合の状況だけを使うモデルになる。
+$A$ が大きな負の値で $B$ が0に近ければ、 $\beta(w)$ はほぼ0になり、試合の状況だけを使うモデルになる。
 
 
 ### 識別性と値の範囲の制約
