@@ -93,7 +93,7 @@ Pollock, J. (2015). *Statistical modelling and Bayesian inference for match outc
 
 　
 　ここのモデルは、このリーグ順位によるチーム行動の変化をモデルで表現することを試みている。
-私が、'scores_by_progress.ipynb'、'tendency_of_scores_by_progress.ipynb'の結果か立てた仮説である「リーグ進捗度による得点数の変化は、リーグ順位によるチーム行動の変化による見かけ上の効果ではないか」という仮説に対応するモデルであると言える。
+私が、`scores_by_progress.ipynb`、`tendency_of_scores_by_progress.ipynb`の結果か立てた仮説である「リーグ進捗度による得点数の変化は、リーグ順位によるチーム行動の変化による見かけ上の効果ではないか」という仮説に対応するモデルであると言える。
 
 以下は、上の博士論文（3章・5章）のモデリング部分をまとめたものである。
 
