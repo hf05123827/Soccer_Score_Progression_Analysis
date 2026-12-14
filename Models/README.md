@@ -84,8 +84,8 @@ L = \exp\left(-\int_0^1 \lambda(t)\,dt\right)\exp\left(-\int_0^1 \mu(t)\,dt\righ
 \mu(t) = \rho(t)\left(\alpha_j \beta_i \cdot \theta_{s_A(t)} + \xi_2 t\right)
 ```
 
-　$s_H(t), s_A(t)$ はそれぞれホーム・アウェイから見た時刻 $t$ の状態。
-それ以外の構造（$\alpha, \beta, \gamma_h, \rho, \xi$）はモデルVIと同じ。推定結果は `recent_scorer_results/` に保存される。
+　$ s_H(t), s_A(t) $ はそれぞれホーム・アウェイから見た時刻 $t$ の状態。
+それ以外の構造（ $\alpha, \beta, \gamma_h, \rho, \xi$ ）はモデルVIと同じ。推定結果は `recent_scorer_results/` に保存される。
 
 
 ## 4. リーグ順位によるチーム行動の変化を表すモデル（Pollock, 2015）
