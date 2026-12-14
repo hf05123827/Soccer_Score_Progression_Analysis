@@ -19,6 +19,16 @@
 
 > Data provided by [StatsBomb](https://statsbomb.com)
 
+## イングランドのリーグデータ
+
+イングランドのリーグの分析には、[Football-Data.co.uk](https://football-data.co.uk/) の試合結果データを使用しています。
+データ本体はリポジトリに含めていません。
+
+- **データソース:** Football-Data.co.uk (https://football-data.co.uk/englandm.php)
+- **対象大会・シーズン:**
+  - Premier League（E0）、Championship（E1）、League One（E2）、League Two（E3）の2021/22〜2024/25
+- **加工:** 各チームにとって何試合目かを表す列（`home_match_week`、`away_match_week`）を追加しています
+
 ---
 
 # Data Availability (English)
@@ -41,3 +51,13 @@ This data is used for research and analysis purposes, on a non-commercial basis.
 <a href="https://statsbomb.com"><img src="assets/hudl-statsbomb-logo-default.png" alt="Hudl StatsBomb" width="240"></a>
 
 > Data provided by [StatsBomb](https://statsbomb.com)
+
+## English league data
+
+The analysis of the English leagues uses match result data from [Football-Data.co.uk](https://football-data.co.uk/).
+The data files are not included in this repository.
+
+- **Data source:** Football-Data.co.uk (https://football-data.co.uk/englandm.php)
+- **Competitions / seasons covered:**
+  - Premier League (E0), Championship (E1), League One (E2), League Two (E3), 2021/22 to 2024/25
+- **Processing:** Columns giving each team's match number in the season (`home_match_week`, `away_match_week`) have been added
