@@ -91,8 +91,11 @@ L = \exp\left(-\int_0^1 \lambda(t)\,dt\right)\exp\left(-\int_0^1 \mu(t)\,dt\righ
 ## 4. リーグ順位によるチーム行動の変化を表すモデル（Pollock, 2015）
 Pollock, J. (2015). *Statistical modelling and Bayesian inference for match outcomes and team behaviour in association football.* PhD thesis, Heriot-Watt University.
 
+　
 　ここのモデルは、このリーグ順位によるチーム行動の変化をモデルで表現することを試みている。
-以下は、上の博士論文（3章・5章）のモデリング部分をまとめたもので、このリポジトリではまだ実装していない。
+私が、'scores_by_progress.ipynb'、'tendency_of_scores_by_progress.ipynb'の結果か立てた仮説である「リーグ進捗度による得点数の変化は、リーグ順位によるチーム行動の変化による見かけ上の効果ではないか」という仮説に対応するモデルであると言える。
+
+以下は、上の博士論文（3章・5章）のモデリング部分をまとめたものである。
 
 ### 基本の考え方：戦力を攻撃と守備に配分する
 　各チーム $k$ は一定の戦力（リソース） $R_k = e^{LR_k}$ を持ち、時刻 $t$ に割合 $\alpha_k$ を攻撃に、残りの $1-\alpha_k$ を守備に使うと考える。
